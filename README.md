@@ -66,12 +66,12 @@ A web app built with React and deployed on Vercel. The code lives on my other Gi
 
 ## 💼 LinkedIn
 
-Let's connect professionally. [Visit my LinkedIn profile](https://www.linkedin.com/in/YOUR-USERNAME).
+Let's connect professionally. [Visit my LinkedIn profile](https://www.linkedin.com/in/pritesh-jain-developer/).
 
 ## 🤝 Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/pritesh-jain-developer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:priteshjainc06@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://codepen.io/Priteshjain-the-developer"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/></a>
   <a href="https://replit.com/@priteshjainc06"><img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit"/></a>
