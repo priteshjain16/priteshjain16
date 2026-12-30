@@ -14,7 +14,7 @@
 
 ## 🚀 Featured projects
 
-### 🔐 Keyora
+### 🔐 Keyora 
 
 **An offline password manager for Android.** No account, no cloud and no internet permission.
 
@@ -27,7 +27,9 @@
 <p>
   <a href="https://github.com/priteshjain16/keyora-android/releases/latest"><img src="https://img.shields.io/badge/Download-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
   <a href="https://github.com/priteshjain16/keyora-android"><img src="https://img.shields.io/badge/View-Source_code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source code"/></a>
+  <img src="https://img.shields.io/badge/Built_with-AI_assistance-8A2BE2?style=for-the-badge" alt="Keyora was built with AI assistance"/>
 </p>
+
 
 ### 🖱️ NeoDefault Windows Cursors
 
